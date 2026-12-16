@@ -1,7 +1,7 @@
 {
   "elephants": {
     "source": "https://playertest.longtailvideo.com/adaptive/elephants_dream_v4/index.m3u8",
-    "checked_at": "2026-12-15T15:25:21.557585+00:00",
+    "checked_at": "2026-12-16T09:30:11.767882+00:00",
     "duration": 653.827,
     "audio": [
       {
@@ -79,7 +79,7 @@
   },
   "bipbop": {
     "source": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8",
-    "checked_at": "2026-12-15T15:25:22.101518+00:00",
+    "checked_at": "2026-12-16T09:30:16.038557+00:00",
     "duration": 600.043,
     "audio": [
       {
@@ -148,7 +148,7 @@
   },
   "angel": {
     "source": "https://storage.googleapis.com/shaka-demo-assets/angel-one-hls/hls.m3u8",
-    "checked_at": "2026-12-15T15:25:23.235746+00:00",
+    "checked_at": "2026-12-16T09:30:20.644088+00:00",
     "duration": 60.0,
     "audio": [
       {
